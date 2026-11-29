@@ -1,0 +1,35 @@
+#Datasets & heavy experiment outputs
+data/
+outputs/
+*.ply
+*.splat
+*.ckpt
+*.pt
+*.pth
+
+#CMake / Build / vcpkg
+build/
+out/
+vcpkg_installed/
+CMakeUserPresets.json
+
+#Visual Studio / MSVC
+.vs/
+*.sln
+*.vcxproj*
+*.user
+*.pdb
+*.ilk
+*.obj
+*.exe
+
+#IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+#Python
+__pycache__/
+*.pyc
+.venv/
